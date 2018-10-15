@@ -1,0 +1,19 @@
+## Welcome to the plets-x1 wiki!
+
+This page holds a summary of the content in the wiki. In case you do not find the information you are looking for, please contact us.
+
+### Core Concepts
+* [1 - Introduction to PLeTs](#)
+* [2 - Software Product Lines](#)
+* [3 - Model-based Testing](#)
+
+### X1 Architecture 
+* [4 - Architecture and Patterns](#)
+* [5 - Product List](#)
+* [6 - References and Previous Work](#)
+
+### Technical Guides
+* [7 - Creating a new product with existing components](#)
+* [8 - Creating a new component](#)
+* [9 - X1 SDK setup, requirements and dependencies](#)
+
