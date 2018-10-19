@@ -16,5 +16,5 @@ This page holds a summary of the content in the wiki. In case you do not find th
 * [7 - Creating a new product with existing components](#)
 * [8 - Creating a new component](#)
 * [9 - X1 SDK setup, requirements and dependencies](#)
-* [10 - Tips on code with unit test](#)
+* [10 - The unit test session](https://github.com/plets-x1/plets-x1/wiki/The-unit-test-session)
 
