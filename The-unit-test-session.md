@@ -8,7 +8,7 @@ A working session to cover a live example of implementing unit tests for an appl
 
 Some key concepts before we start
 
-* Unit tests are totally decoupled of external variable/data/system
+* Unit tests are totally decoupled from external variables/data/systems
 * Focus on the Test Pyramid
 
 	![Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid/testPyramid.png)
@@ -16,14 +16,14 @@ Some key concepts before we start
 * Use dependency injection whenever possible
 * Make dependency injection usage always possible
 * Test coverages matters, but is not everything
-* The three As:
+* The three A's:
 	* Arrange
 	* Act
 	* Assert
 
-#### The beginnig
+#### The beginning
 
-The session will start with a simple console application that is incomplete. It has some methods implemented and other trowing exceptions. We will implement tests for this methods, some examples of tests we will implement:
+The session will start with a simple console application that is incomplete. It has some methods implemented and others throwing exceptions. We will implement tests for these methods. Some examples of tests we will implement:
 
 * Success tests: make sure the methods do what they are supposed to do
 * Negative tests: check if the validations in the methods are working
