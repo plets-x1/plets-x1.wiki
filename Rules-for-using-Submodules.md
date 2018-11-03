@@ -2,6 +2,8 @@ The PLeTs project makes use of submodules to control access permissions to the S
 
 Breaking ANY of these rules will more than likely immediately cause problems in SEVERAL repositories. If this happens, LET EVERYONE KNOW IT HAPPENED. Other team members will have to be made aware of the problem and all affected repositories will be on lockdown until an administrator can fix the issue. DO NOT TRY TO FIX THE ISSUE YOURSELF UNLESS EXPLICITLY GIVEN PERMISSION BY AN ADMINISTRATOR. We would much rather stop what we're doing and fix it ourselves than have an even bigger mess to solve later on. Also don't be afraid to let us know: mistakes happen, and sometimes the wrong commands get used at the wrong times. Just make sure to always bear Rule 0 in mind, and everything should be okay.
 
+Using submodules can become a nuisance due to git constantly asking you for credentials. To solve that problem, read [this](https://stackoverflow.com/questions/35942754/how-to-save-username-and-password-in-git) StackOverflow page. Use these tricks responsibly.
+
 If you have any suggestions on how to improve our use of submodules, please let an administrator know and we will consider it. We are aware that the current usage rules are very clunky, but unfortunately we have not come up with better solutions yet.
 
 0. NEVER modify a submodule. The purpose of submodules is to give one repository access to the artifacts contained in another, NOT to allow modification of an entire tree structure at once. If you wish to modify the contents of a submodule, clone that particular repository on its own and modify it there.
