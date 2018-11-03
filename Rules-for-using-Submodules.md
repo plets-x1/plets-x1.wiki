@@ -27,7 +27,7 @@ git submodule foreach --recursive
 ```
 git submodule add -b [BranchName] [RepositoryURL]
 git add --all
-git commit -a -m '[Commit message]'
+git commit -a -m "[Commit message]"
 git push
 ```
 
