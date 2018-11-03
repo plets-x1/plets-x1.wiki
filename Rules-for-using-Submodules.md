@@ -10,11 +10,15 @@ If you have any suggestions on how to improve our use of submodules, please let 
 
 2. Whenever working with a repository that contains submodules, remember to PULL all of those submodules before starting a work session. The modifications are NOT automatically propagated, so get in the habit of doing a recursive pull every time you start working on something. The command is:
 
-`git pull --recurse-submodules`
+```
+git pull --recurse-submodules
+```
 
 3. Conversely, when working with a repository that contains submodules, do NOT use recursive push. This will most likely cause errors for anyone else working on those repositories, and may even over-write entire repositories with old information, requiring rollbacks. In general, you do not want to use ANY commands that begin with:
 
-`git submodule foreach --recursive`
+```
+git submodule foreach --recursive
+```
 
 4. When creating a repository that must make use of submodules, make sure to add them responsibly. Remember you can only add repositories you have access permissions for. To add them properly, first make sure the repository you want to submodule is up to date on Github. Then, use the following command to add the submodule, and immediately push the main repository to update Github:
 
@@ -27,8 +31,12 @@ git push
 
 5. When cloning a repository that contains submodules, you can make your life easier through the command:
 
-`git clone --recursive [URL]`
+```
+git clone --recursive [URL]
+```
 
 Remember again that changes to submodules are NOT automatically propagated, so make sure to do a recursive pull after cloning, just to be sure:
 
-`git pull --recurse-submodules`
+```
+git pull --recurse-submodules
+```
