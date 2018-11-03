@@ -23,5 +23,5 @@ This page holds a summary of the content in the wiki. In case you do not find th
 
 ### Training and Tutorials
 
-* [10 - The unit test session](https://github.com/plets-x1/plets-x1/wiki/The-unit-test-session)
-* [11 - Converting Legacy Components to the new structure](https://github.com/plets-x1/plets-x1/wiki/Converting-Legacy-Components-to-the-new-structure)
+* [The unit test session](https://github.com/plets-x1/plets-x1/wiki/The-unit-test-session)
+* [Converting Legacy Components to the new structure](https://github.com/plets-x1/plets-x1/wiki/Converting-Legacy-Components-to-the-new-structure)
