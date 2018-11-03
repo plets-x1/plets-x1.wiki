@@ -20,6 +20,8 @@ Finally, you will need to edit the .csproj file to work with the new directory s
 
 Now that the new component repository is finished, push it to Github. If you have administrator permissions, make sure to add this component as a submodule to the appropriate folder of [plets-x1](https://github.com/plets-x1/plets-x1). Otherwise, just let an administrator know that you're done with that component. Make sure to send the administrator the name of the component and its role, so they know where to put it.
 
+# Administrator Instructions
+
 If you are an administrator, this is how you will go about adding the submodule. First, clone if necessary and execute a recursive pull on the plets-x1 repository:
 
 ```
