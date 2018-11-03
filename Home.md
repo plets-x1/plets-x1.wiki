@@ -3,7 +3,8 @@
 This page holds a summary of the content in the wiki. In case you do not find the information you are looking for, please contact us.
 
 ### Project Rules
-* [Rules for using Submodules](https://github.com/plets-x1/plets-x1/wiki/Rules-for-using-Submodules)
+* [Using Submodules](https://github.com/plets-x1/plets-x1/wiki/Using-Submodules)
+* [Project Directory Structure](https://github.com/plets-x1/plets-x1/wiki/Project-Directory-Structure)
 
 ### Core Concepts
 * [1 - Introduction to PLeTs](#)
