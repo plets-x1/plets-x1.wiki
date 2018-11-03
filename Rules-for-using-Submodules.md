@@ -18,10 +18,10 @@ If you have any suggestions on how to improve our use of submodules, please let 
 
 4. When creating a repository that must make use of submodules, make sure to add them responsibly. Remember you can only add repositories you have access permissions for. To add them properly, first make sure the repository you want to submodule is up to date on Github. Then, use the following command to add the submodule, and immediately push the main repository to update Github:
 
-`git submodule add -b [BranchName] [RepositoryURL]`
-`git add --all`
-`git commit -a -m '[Commit message]'`
-`git push`
+`git submodule add -b [BranchName] [RepositoryURL]
+git add --all
+git commit -a -m '[Commit message]'
+git push`
 
 5. When cloning a repository that contains submodules, you can make your life easier through the command:
 
