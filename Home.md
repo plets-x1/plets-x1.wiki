@@ -2,6 +2,9 @@
 
 This page holds a summary of the content in the wiki. In case you do not find the information you are looking for, please contact us.
 
+### Project Rules
+* [Rules for using Submodules](https://github.com/plets-x1/plets-x1/wiki/Rules-for-using-Submodules)
+
 ### Core Concepts
 * [1 - Introduction to PLeTs](#)
 * [2 - Software Product Lines](#)
